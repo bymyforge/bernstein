@@ -118,14 +118,14 @@ frozen adapter locally, not only in this table.
 | Adapter | Binary | Last-green version | Verified | Receipt |
 |---|---|---|---|---|
 | agy | `agy` | 1.0.0 | 2026-07-11T05:57:23Z (stale) | `006fb946868d` |
-| claude | `claude` | 2.1.224 | 2026-08-07T06:04:21Z | `dfac3d6796ff` |
-| codex | `codex` | 0.147.0 | 2026-08-07T06:04:21Z | `34146527aef9` |
-| copilot | `copilot` | 1.0.78 | 2026-08-07T06:04:21Z | `c159c088b80b` |
-| gemini | `gemini` | 0.54.4 | 2026-08-07T06:04:21Z | `9e160d13e0a2` |
-| kimi | `kimi` | 1.49.0 | 2026-08-07T06:04:21Z | `020b12dd3bca` |
-| opencode | `opencode` | 1.18.14 | 2026-08-07T06:04:21Z | `4919b19f2501` |
-| pydantic_ai | `clai` | 2.26.0 | 2026-08-07T06:04:21Z | `f499f1e10838` |
-| qwen | `qwen` | 0.21.7 | 2026-08-07T06:04:21Z | `fa89a478502d` |
+| claude | `claude` | 2.1.229 | 2026-08-13T06:12:14Z | `fb370e76eb11` |
+| codex | `codex` | 0.147.0 | 2026-08-13T06:12:14Z | `d02687b579aa` |
+| copilot | `copilot` | 1.0.79 | 2026-08-13T06:12:14Z | `b1b17b9bb90a` |
+| gemini | `gemini` | 0.55.1 | 2026-08-13T06:12:14Z | `39597ca65a43` |
+| kimi | `kimi` | 1.49.0 | 2026-08-13T06:12:14Z | `f2ed34f2988d` |
+| opencode | `opencode` | 1.18.18 | 2026-08-13T06:12:14Z | `a791543631c6` |
+| pydantic_ai | `clai` | 2.29.0 | 2026-08-13T06:12:14Z | `0379f56f9358` |
+| qwen | `qwen` | 0.21.11 | 2026-08-13T06:12:14Z | `8ee0e7dc0fd8` |
 <!-- last-green:end -->
 
 ## Operator knobs
